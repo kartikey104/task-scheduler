@@ -1,0 +1,8 @@
+{
+  "name": "Example interval",
+  "command": ["echo", "interval tick"],
+  "schedule": {
+    "type": "interval",
+    "seconds": 10
+  }
+}

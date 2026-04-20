@@ -1,0 +1,9 @@
+{
+  "id": "example-cron",
+  "name": "Every minute at second 0",
+  "command": ["echo", "cron tick"],
+  "schedule": {
+    "type": "cron",
+    "expression": "* * * * *"
+  }
+}
